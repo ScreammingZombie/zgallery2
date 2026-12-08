@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/z_bg"
+    android:orientation="vertical">
+
+    <!-- weightSum 5 con 4 pestañas de peso 1: ocupan el 80% del ancho, centradas -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal"
+        android:orientation="horizontal"
+        android:padding="4dp"
+        android:weightSum="5">
+
+        <Button
+            android:id="@+id/tab0"
+            style="@style/ZTab"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:text="Carpetas" />
+
+        <Button
+            android:id="@+id/tab1"
+            style="@style/ZTab"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:text="Fecha" />
+
+        <Button
+            android:id="@+id/tab2"
+            style="@style/ZTab"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:text="Nombre" />
+
+        <Button
+            android:id="@+id/tab3"
+            style="@style/ZTab"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:text="Todo" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/barTools"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="4dp"
+        android:paddingEnd="4dp"
+        android:paddingBottom="4dp">
+
+        <Button
+            android:id="@+id/btnOrder"
+            style="@style/ZBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:text="Invertir orden" />
+
+        <Button
+            android:id="@+id/btnDup"
+            style="@style/ZBtn"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:text="Duplicados" />
+    </LinearLayout>
+
+    <HorizontalScrollView
+        android:id="@+id/barSel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="4dp"
+            android:paddingEnd="4dp"
+            android:paddingBottom="4dp">
+
+            <TextView
+                android:id="@+id/txtSel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="6dp"
+                android:textColor="@color/z_text"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnSelCancel"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Cancelar" />
+
+            <Button
+                android:id="@+id/btnSelAll"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Todas" />
+
+            <Button
+                android:id="@+id/btnShare"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Compartir" />
+
+            <Button
+                android:id="@+id/btnMove"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Mover" />
+
+            <Button
+                android:id="@+id/btnCopy"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Copiar" />
+
+            <Button
+                android:id="@+id/btnProtect"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Proteger"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnRename"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Renombrar" />
+
+            <Button
+                android:id="@+id/btnInfo"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Info" />
+
+            <Button
+                android:id="@+id/btnPathInfo"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Ruta"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnDelete"
+                style="@style/ZBtnDanger"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="2dp"
+                android:text="Borrar" />
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtEmpty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:padding="24dp"
+            android:text="No hay fotos ni videos acá."
+            android:textColor="@color/z_dim"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <LinearLayout
+            android:id="@+id/panelPerm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="Para mostrar, mover y borrar tus fotos necesito el permiso de acceso a todos los archivos."
+                android:textColor="@color/z_text"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnPerm"
+                style="@style/ZBtn"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Dar permiso" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

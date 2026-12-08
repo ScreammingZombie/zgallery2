@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Zombie" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/z_bg</item>
+        <item name="android:statusBarColor">@color/z_bg</item>
+        <item name="android:navigationBarColor">@color/z_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/z_text</item>
+        <item name="android:textColorSecondary">@color/z_dim</item>
+        <item name="android:textColorHint">@color/z_dim</item>
+        <item name="colorPrimary">@color/z_green_dark</item>
+        <item name="colorPrimaryDark">@color/z_bg</item>
+        <item name="colorAccent">@color/z_green</item>
+        <item name="colorControlNormal">@color/z_dim</item>
+        <item name="colorControlActivated">@color/z_green</item>
+        <item name="alertDialogTheme">@style/ZDialog</item>
+    </style>
+
+    <style name="ZDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog</item>
+        <item name="android:textColorPrimary">@color/z_text</item>
+        <item name="android:textColorSecondary">@color/z_dim</item>
+        <item name="android:textColorHint">@color/z_dim</item>
+        <item name="colorAccent">@color/z_green</item>
+        <item name="colorControlNormal">@color/z_dim</item>
+        <item name="colorControlActivated">@color/z_green</item>
+        <item name="buttonBarButtonStyle">@style/ZDialogButton</item>
+    </style>
+
+    <style name="ZDialogButton" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">@color/z_green</item>
+    </style>
+
+    <style name="ZBtn" parent="Widget.AppCompat.Button">
+        <item name="android:background">@drawable/bg_btn</item>
+        <item name="android:textColor">@color/z_btn_text</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">40dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:stateListAnimator">@null</item>
+    </style>
+
+    <style name="ZBtnDanger" parent="ZBtn">
+        <item name="android:background">@drawable/bg_btn_danger</item>
+        <item name="android:textColor">@color/z_btn_text_danger</item>
+    </style>
+
+    <!-- Pestañas: 80% del alto y del texto de los botones comunes (40dp -> 32dp, 14sp -> 11.2sp) -->
+    <style name="ZTab" parent="ZBtn">
+        <item name="android:background">@drawable/bg_tab</item>
+        <item name="android:textSize">11.2sp</item>
+        <item name="android:minHeight">32dp</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">0dp</item>
+        <item name="android:paddingBottom">0dp</item>
+    </style>
+</resources>

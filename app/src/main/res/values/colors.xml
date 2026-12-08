@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="z_bg">#0A0F0A</color>
+    <color name="z_surface">#131C12</color>
+    <color name="z_surface2">#1B2A19</color>
+    <color name="z_green">#7ED321</color>
+    <color name="z_green_dark">#2E5A1C</color>
+    <color name="z_text">#D8F5C0</color>
+    <color name="z_dim">#7A8F70</color>
+    <color name="z_red">#7A1A16</color>
+    <color name="z_red_light">#FF6B5E</color>
+    <color name="ic_launcher_background">#0A0F0A</color>
+</resources>
